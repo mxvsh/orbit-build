@@ -4,11 +4,11 @@
     <title>Orbit</title>
     <item>
       <title>Version 0.1.0</title>
-      <pubDate>Wed, 01 Jul 2026 13:48:41 +0530</pubDate>
+      <pubDate>Wed, 01 Jul 2026 13:58:25 +0530</pubDate>
       <sparkle:version>0.1.0</sparkle:version>
       <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/mxvsh/orbit-build/releases/download/v0.1.0/Orbit-0.1.0.dmg" length="2183102" type="application/octet-stream" OsdO7OCNPU+T19akC9gc0FAzz5YuCUUzf+Kgl0ifGMpdaHlWnMKpIYVtUfU5rtkY/s5RhspTDSzJcD2p27QQBQ== />
+      <enclosure url="https://github.com/mxvsh/orbit-build/releases/download/v0.1.0/Orbit-0.1.0.dmg" length="2185681" type="application/octet-stream" pD9ftaZTSrpwVqg/ywI3zkJNUhq2tQd9wU9VtAbtASbthTIT+YLHmai5xeMlKb5oaUOl9MNXP48JBmtEHlDvDw== />
     </item>
   </channel>
 </rss>
